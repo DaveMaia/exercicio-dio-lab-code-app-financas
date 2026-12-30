@@ -88,6 +88,9 @@ O **Design Universal** é um princípio central da proposta: tornar a experiênc
 
 **Direção de interface:** cards arredondados, tipografia legível, ícones claros, gráficos simples, contraste adequado e layout responsivo.
 
+<img width="1536" height="1024" alt="Designer (1)" src="https://github.com/user-attachments/assets/3d751aea-6d7d-4fce-8db4-fe70fe033bce" />
+
+
 ## ✨ Funcionalidades do MVP
 
 ### 1. 💬 Registro de gastos por chat

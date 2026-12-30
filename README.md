@@ -26,7 +26,7 @@ O **FinanC.IA** é um **conceito de aplicativo de organização de finanças pes
 >
 > 🤖 **Fin:** "Anotado! 💚 Registrei R$ 35 em Alimentação. Quer conferir seus gastos do mês?"
 
-**Importante:** o projeto documenta um MVP conceitual. As interações acima são exemplos ilustrativos, não funcionalidades já implementadas.
+**Importante:** este README apresenta o conceito do FinanC.IA. Exemplos de diálogo e números são ilustrativos; recursos ainda precisam ser prototipados e validados.
 
 ## 🧠 O que é Vibe Coding?
 
@@ -58,6 +58,22 @@ Muitas pessoas têm dificuldade para manter o controle financeiro porque registr
 - 📊 **Visualizar** receitas, despesas e saldo em um painel claro.
 - 🎯 **Definir metas** e acompanhar seu progresso.
 - 🤖 **Receber orientações educativas** de uma assistente virtual.
+
+## ♿ Design Universal e acessibilidade
+
+O **Design Universal** é um princípio central da proposta: tornar a experiência compreensível e utilizável pelo maior número possível de pessoas, inclusive iniciantes em tecnologia e pessoas com diferentes necessidades de acessibilidade.
+
+| Princípio | Aplicação prevista |
+|:--|:--|
+| 🔤 Legibilidade | Tipografia clara, contraste adequado e textos redimensionáveis |
+| 🧭 Navegação simples | Poucas etapas e organização previsível |
+| 🔊 Alternativas de interação | Planejar compatibilidade com leitores de tela e comandos por voz |
+| 👁️ Feedback acessível | Confirmações textuais e visuais, sem depender só de cores ou sons |
+| ⌨️ Inclusão | Navegação por teclado e identificação clara dos controles |
+| 🧠 Linguagem simples | Mensagens curtas, instruções objetivas e correção de erros |
+
+> [!NOTE]
+> Esses são **requisitos de projeto**, não testes de acessibilidade já concluídos.
 
 ## 🎨 Identidade visual
 
@@ -133,6 +149,10 @@ A **Fin** é a personalidade proposta para a assistente virtual.
 
 > [!CAUTION]
 > As sugestões são educativas e não substituem aconselhamento financeiro profissional. Recomendações devem se basear nos dados autorizados pelo usuário.
+
+### 🔗 Integração de contas e cartões (possível evolução)
+
+Uma referência interessante do projeto analisado é a possibilidade de reunir informações de contas e cartões. No **FinanC.IA**, isso fica como **ideia futura**, sujeita a consentimento, viabilidade técnica e cuidados com dados financeiros. **Não faz parte do MVP inicial.**
 
 ### 5. 📈 Relatórios e insights
 
@@ -216,12 +236,40 @@ ENTREGÁVEIS
 4. Escopo priorizado do MVP e requisitos essenciais.
 5. Proposta de interface e identidade visual.
 6. Plano simples de validação com usuários e métricas.
+7. Requisitos de Design Universal: leitores de tela, teclado, voz,
+   legibilidade, feedback acessível e linguagem simples.
 
 IMPORTANTE
 Nesta etapa, entregar apenas o conceito e o planejamento do MVP.
 Não afirmar que há integração, automação ou app funcional.
 Responder em português brasileiro.
 ```
+
+## 💬 Interações e aprendizados com ferramentas de IA
+
+O exemplo de projeto compartilhado trouxe uma sequência útil para orientar a prototipação no Lovable. Abaixo estão **prompts de referência adaptados ao FinanC.IA**, não registros de conversas efetivamente realizadas neste projeto.
+
+**1️⃣ Solicitação inicial**
+
+> Crie um protótipo do **FinanC.IA** com base no PRD deste README. Priorize chat para registro de despesas, dashboard, metas, relatórios e Design Universal.
+
+**2️⃣ Teste e correção de metas**
+
+> Criei uma meta chamada **Reserva de Emergência**, mas ela não apareceu na lista de metas. Verifique a sincronização entre o chat e o componente de metas. Mostre também onde encontro os gráficos e o extrato.
+
+**3️⃣ Evolução dos relatórios**
+
+> Adicione uma tela de relatórios com gráficos acessíveis, filtros simples e extrato detalhado das transações, mantendo a identidade visual do FinanC.IA.
+
+### 🧩 O que observar ao testar
+
+- A meta criada por conversa aparece na área de metas?
+- O usuário encontra gráficos e extrato sem ajuda?
+- Os valores do dashboard correspondem ao histórico?
+- Há confirmação e opção de correção dos lançamentos?
+- O fluxo funciona com teclado e leitor de tela?
+
+> 💡 **Lição do exemplo estudado:** refinar o PRD antes de usar uma ferramenta com interações limitadas ajuda a concentrar pedidos importantes. Também é essencial testar se os componentes da interface refletem as ações feitas no chat.
 
 ## 🛠️ Ferramentas e tecnologias
 
@@ -275,10 +323,17 @@ Adicione aqui capturas de tela das interações com IA e dos protótipos, quando
 - [x] 📝 Documentar o PRD e o prompt-base.
 - [x] 🎨 Propor identidade visual.
 - [x] 📱 Planejar o fluxo de telas.
-- [ ] 🤖 Registrar interações reais com Copilot ou Lovable.
+- [ ] 🤖 Registrar interações reais com Copilot ou Lovable para o FinanC.IA.
 - [ ] 🖼️ Produzir protótipos e capturas de tela.
 - [ ] 🧪 Validar o conceito com usuários.
 - [ ] 🚀 Avaliar implementação funcional futura.
+
+## 🔍 Referência estudada
+
+O projeto **App de Finanças Pessoais do Venilton com Vibe Coding** serviu como referência para fortalecer o PRD, o Design Universal e os cenários de teste. A versão aqui apresentada preserva **o nome, a identidade e o escopo do FinanC.IA**, com redação própria.
+
+- 📚 [Repositório de referência](https://github.com/falvojr/dio-lab-vibe-coding-app-financas)
+- 🧪 [Protótipo citado na referência](https://conversa-fin-amigo.lovable.app/) (não é o protótipo do FinanC.IA)
 
 ## 🧩 Reflexões e aprendizados
 
@@ -288,6 +343,10 @@ Adicione aqui capturas de tela das interações com IA e dos protótipos, quando
 - Funcionalidades prioritárias para o MVP.
 - Um prompt reutilizável para orientar a IA.
 - Critérios para avaliar a experiência do usuário.
+
+### 💬 O que a referência ensinou sobre conversar com IAs?
+
+Quanto mais claros forem o objetivo, o contexto e os critérios de aceitação, mais fácil será avaliar o que a IA entregou. Um resultado visual convincente não dispensa verificar se as funções realmente se conectam, como no caso de metas criadas pelo chat que precisam aparecer na tela correspondente.
 
 ### ⚠️ O que ainda precisa ser testado?
 

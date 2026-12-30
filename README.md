@@ -1,6 +1,3 @@
-Seu projeto já tem uma proposta muito interessante: usar inteligência artificial para tornar a organização financeira mais simples e acessível. Vamos transformá-lo em um README.md moderno, visualmente atraente e com aparência de projeto profissional, ideal para apresentar no GitHub e entregar na DIO.
-
-A versão abaixo utiliza badges, banners, cards, tabelas, emojis, diagramas e seções organizadas, mantendo o foco no desafio de Vibe Coding.
 
 💸 FinanC.IA
 Seu dinheiro organizado. Sua vida mais leve. ✨
